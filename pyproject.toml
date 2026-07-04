@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regents-llm-eval"
+version = "0.1.0"
+description = "An open Regents-style eval set with a failure-mode taxonomy, plus a harness that scores an LLM by subject and by failure mode. Offline, stdlib-only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ben Godgart" }]
+keywords = ["llm", "evals", "benchmark", "education", "dataset", "regents", "failure-modes"]
+dependencies = []
+
+[project.scripts]
+regents-eval = "regents_eval.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bengodgart/regents-llm-eval"
+
+[tool.setuptools]
+packages = ["regents_eval"]

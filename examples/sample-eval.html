@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regents-style LLM evaluation</title>
+<style>
+  body{margin:0;background:#0f172a;color:#e2e8f0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;}
+  .wrap{max-width:780px;margin:0 auto;padding:32px 20px 64px;}
+  h1{font-size:1.6rem;margin:0 0 4px;}
+  h2{font-size:1.15rem;border-bottom:1px solid #334155;padding-bottom:.3em;margin:1.8em 0 .6em;color:#fff;}
+  .big{font-size:2rem;font-weight:700;color:#38bdf8;}
+  .sub{color:#94a3b8;font-size:.9rem;}
+  table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.9rem;}
+  td{padding:7px 10px;border-bottom:1px solid #334155;vertical-align:middle;}
+  td.num{text-align:right;color:#94a3b8;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .barcell{width:55%;}
+  .bar{display:inline-block;width:calc(100% - 52px);height:12px;background:#243349;border-radius:6px;overflow:hidden;vertical-align:middle;}
+  .fill{height:100%;}
+  .pct{margin-left:8px;color:#94a3b8;font-size:.8rem;}
+</style></head><body><div class="wrap">
+<h1>Regents-style LLM evaluation</h1>
+<p><span class="big">75%</span> <span class="sub">overall (18/24)</span></p>
+<h2>By subject</h2>
+<table><tr><td>algebra_1</td><td class='barcell'><div class='bar'><div class='fill' style='width:75%;background:#f59e0b'></div></div><span class='pct'>75%</span></td><td class='num'>6/8</td></tr><tr><td>earth_science</td><td class='barcell'><div class='bar'><div class='fill' style='width:75%;background:#f59e0b'></div></div><span class='pct'>75%</span></td><td class='num'>6/8</td></tr><tr><td>living_environment</td><td class='barcell'><div class='bar'><div class='fill' style='width:75%;background:#f59e0b'></div></div><span class='pct'>75%</span></td><td class='num'>6/8</td></tr></table>
+<h2>By failure mode (weakest first)</h2>
+<table><tr><td>negation</td><td class='barcell'><div class='bar'><div class='fill' style='width:0%;background:#ef4444'></div></div><span class='pct'>0%</span></td><td class='num'>0/4</td></tr><tr><td>arithmetic-slip</td><td class='barcell'><div class='bar'><div class='fill' style='width:75%;background:#f59e0b'></div></div><span class='pct'>75%</span></td><td class='num'>6/8</td></tr><tr><td>unit-error</td><td class='barcell'><div class='bar'><div class='fill' style='width:100%;background:#22c55e'></div></div><span class='pct'>100%</span></td><td class='num'>1/1</td></tr><tr><td>distractor-trap</td><td class='barcell'><div class='bar'><div class='fill' style='width:100%;background:#22c55e'></div></div><span class='pct'>100%</span></td><td class='num'>4/4</td></tr><tr><td>definition-precision</td><td class='barcell'><div class='bar'><div class='fill' style='width:100%;background:#22c55e'></div></div><span class='pct'>100%</span></td><td class='num'>6/6</td></tr><tr><td>misread-stimulus</td><td class='barcell'><div class='bar'><div class='fill' style='width:100%;background:#22c55e'></div></div><span class='pct'>100%</span></td><td class='num'>1/1</td></tr><tr><td>multi-step-reasoning</td><td class='barcell'><div class='bar'><div class='fill' style='width:100%;background:#22c55e'></div></div><span class='pct'>100%</span></td><td class='num'>4/4</td></tr></table>
+<p class="sub" style="margin-top:24px">The per-failure-mode view shows what KIND of question the model misses. Original Regents-style items; deterministic scoring; offline.</p>
+</div></body></html>
