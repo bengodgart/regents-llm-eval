@@ -8,7 +8,7 @@ lifecycle: 'shipped. Published on GitHub as a CLI and a dataset; there is no hos
 pricing: 'Free. Code MIT licensed, data CC BY 4.0. No API key needed to run the harness.'
 generated:
   by: claude-opus-5
-  at: '2026-07-29T04:24:12+00:00'
+  at: '2026-07-29T04:31:42+00:00'
 status: stable
 resource: https://github.com/bengodgart/regents-llm-eval.git
 ---
