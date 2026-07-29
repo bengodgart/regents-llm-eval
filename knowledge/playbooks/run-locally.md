@@ -4,7 +4,7 @@ title: Run regents-llm-eval locally
 description: 'How to score a model against the Regents eval set on a dev machine.'
 generated:
   by: claude-opus-5
-  at: '2026-07-29T05:20:00+00:00'
+  at: '2026-07-29T04:24:12+00:00'
 status: stable
 ---
 
